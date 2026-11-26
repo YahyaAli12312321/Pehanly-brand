@@ -40,7 +40,7 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^8.9.5",
     "multer": "^2.4.0",
-    "nodemailer": "^10.1.7",
+    "nodemailer": "^10.4.0",
     "pino": "^9.6.0",
     "pino-http": "^10.4.0",
     "zod": "^3.24.1"

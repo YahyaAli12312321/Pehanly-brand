@@ -10,7 +10,6 @@ import { resolve } from 'node:path';
 const root = process.cwd();
 const dist = resolve(root, 'dist');
 mkdirSync(dist, { recursive: true });
-
 function loadDotEnv() {
   const p = resolve(root, '.env');
   if (!existsSync(p)) return {};

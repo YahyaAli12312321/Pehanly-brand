@@ -10,3 +10,4 @@ export const SITE_NAME = 'PEHAN LY';
 export const DEFAULT_DESCRIPTION =
   'PEHAN LY - contemporary Pakistani clothing: retail, wholesale, custom manufacturing and printing & branding.';
 export const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || '';
+  
